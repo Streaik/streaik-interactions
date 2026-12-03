@@ -12,6 +12,7 @@ public sealed class InteractionToolJsonConverter : JsonConverter<InteractionTool
         ["url_context"] = typeof(InteractionUrlContextTool),
         ["computer_use"] = typeof(InteractionComputerUseTool),
         ["mcp_server"] = typeof(InteractionMcpServerTool),
+        ["tool_search"] = typeof(InteractionToolSearchTool),
         ["google_search"] = typeof(InteractionGoogleSearchTool),
         ["file_search"] = typeof(InteractionFileSearchTool),
         ["google_maps"] = typeof(InteractionGoogleMapsTool),

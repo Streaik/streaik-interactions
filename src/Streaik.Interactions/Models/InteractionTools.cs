@@ -79,6 +79,29 @@ public sealed class InteractionFunctionTool : InteractionTool
 
     [JsonPropertyName("parameters")]
     public JsonElement? Parameters { get; set; }
+
+    [JsonPropertyName("defer_loading")]
+    public bool? DeferLoading { get; set; }
+
+    [JsonPropertyName("short_description")]
+    public string? ShortDescription { get; set; }
+}
+
+public sealed class InteractionToolSearchTool : InteractionTool
+{
+    public InteractionToolSearchTool() => Type = "tool_search";
+
+    [JsonPropertyName("execution")]
+    public string? Execution { get; set; }
+
+    [JsonPropertyName("name")]
+    public string? Name { get; set; }
+
+    [JsonPropertyName("description")]
+    public string? Description { get; set; }
+
+    [JsonPropertyName("parameters")]
+    public JsonElement? Parameters { get; set; }
 }
 
 public sealed class InteractionCodeExecutionTool : InteractionTool
@@ -135,6 +158,12 @@ public sealed class InteractionMcpServerTool : InteractionTool
 
     [JsonPropertyName("allowed_tools")]
     public List<InteractionAllowedTools>? AllowedTools { get; set; }
+
+    [JsonPropertyName("defer_loading")]
+    public bool? DeferLoading { get; set; }
+
+    [JsonPropertyName("credential")]
+    public string? Credential { get; set; }
 }
 
 public sealed class InteractionGoogleSearchTool : InteractionTool

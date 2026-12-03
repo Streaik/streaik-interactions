@@ -24,6 +24,34 @@ public sealed class InteractionFunctionCallStep : InteractionStep
 
 }
 
+public sealed class InteractionToolSearchCallStep : InteractionStep
+{
+    public InteractionToolSearchCallStep() => Type = "tool_search_call";
+
+    [JsonPropertyName("id")]
+    public string? Id { get; set; }
+
+    [JsonPropertyName("arguments")]
+    public JsonElement? Arguments { get; set; }
+
+    [JsonPropertyName("signature")]
+    public string? Signature { get; set; }
+}
+
+public sealed class InteractionToolSearchResultStep : InteractionStep
+{
+    public InteractionToolSearchResultStep() => Type = "tool_search_result";
+
+    [JsonPropertyName("call_id")]
+    public string? CallId { get; set; }
+
+    [JsonPropertyName("result")]
+    public JsonElement? Result { get; set; }
+
+    [JsonPropertyName("signature")]
+    public string? Signature { get; set; }
+}
+
 public sealed class InteractionCodeExecutionCallStep : InteractionStep
 {
     public InteractionCodeExecutionCallStep()

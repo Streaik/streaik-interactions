@@ -37,6 +37,8 @@ public sealed class InteractionStepJsonConverter : JsonConverter<InteractionStep
 {
     internal static readonly Dictionary<string, Type> StepTypes = new(StringComparer.OrdinalIgnoreCase)
     {
+        ["tool_search_call"] = typeof(InteractionToolSearchCallStep),
+        ["tool_search_result"] = typeof(InteractionToolSearchResultStep),
         ["user_input"] = typeof(InteractionUserInputStep),
         ["model_output"] = typeof(InteractionModelOutputStep),
         ["thought"] = typeof(InteractionThoughtStep),
